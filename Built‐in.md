@@ -7,6 +7,14 @@ public Frame(int width, int height)
     Height = height;
 }
 ```
+```
+public frame(int width, int height, RGBColor[] colorList)
+{
+    ColorList = colorList;
+    Width = width;
+    Height = height;
+}
+```
 
 ### RGBColor
 ```
