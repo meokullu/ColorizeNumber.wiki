@@ -21,21 +21,33 @@ All colorize functions return RGBColor.
 ```
 ColorizeFunc(byte number)
 ```
+![ColorizeFunc](https://github.com/meokullu/ColorizeNumber/assets/4971757/661dd8f2-b71b-4f5a-80c7-0bb34f0a8cfe)
+
 ```
 ColorizeFuncMidTones(byte number)
 ```
+![ColorizeFuncMidTones](https://github.com/meokullu/ColorizeNumber/assets/4971757/c240a336-42ba-4ec1-a28a-2aca75a01fd5)
+
 ```
 ColorizeFuncByDuality(byte number)
 ```
+![ColorizeFuncByDuality](https://github.com/meokullu/ColorizeNumber/assets/4971757/2bba5f4e-4007-4932-95f8-c26fc05d6143)
+
 ```
 ColorizeFuncByRedRate(byte number)
 ```
+![ColorizeFuncByRedRate](https://github.com/meokullu/ColorizeNumber/assets/4971757/68b6d073-b81a-4140-8d89-639bc00b7cac)
+
 ```
 ColorizeFuncByGreenRate(byte number)
 ```
+![ColorizeFuncByGreenRate](https://github.com/meokullu/ColorizeNumber/assets/4971757/eb15bb1e-c977-4ca4-aa5c-ac1530dadb8e)
+
 ```
 ColorizeFuncByBlueRate(byte number)
 ```
+![ColorizeFuncByBlueRate](https://github.com/meokullu/ColorizeNumber/assets/4971757/0a872608-d3d9-488d-9ee8-eb5b24b209be)
+
 ### CreateBitmap
 
 ```
