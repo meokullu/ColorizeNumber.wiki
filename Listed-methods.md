@@ -14,13 +14,28 @@ Returns Frame which consists array list of RGBColor.
 
 ### ColorizeFunc
 
-```
-ColorizeFunc(byte number)
-```
-Returns RGBColor.
+All colorize functions return RGBColor.
 
 * byte number: Number value which will be converted to RGBColor via function.
 
+```
+ColorizeFunc(byte number)
+```
+```
+ColorizeFuncMidTones(byte number)
+```
+```
+ColorizeFuncByDuality(byte number)
+```
+```
+ColorizeFuncByRedRate(byte number)
+```
+```
+ColorizeFuncByGreenRate(byte number)
+```
+```
+ColorizeFuncByBlueRate(byte number)
+```
 ### CreateBitmap
 
 ```
@@ -32,9 +47,22 @@ Returns Bitmap which is filled with given colorList from frame.
 
 ### GetBitmap
 
- ```
+```
 GetBitmap(Frame frame)
 ```
 Returns Frame which is created with given frame.
 
 * Bitmap bitmap: A bitmap.
+
+### Color - RGBColor conversion.
+
+```
+ToColor(RGBColor rGBColor)
+```
+Returns Color.
+* RGBColor rGBColor: RGBColor value whose will be converted to `System.Drawing.Color`.
+```
+ToRGBColor(Color color)
+```
+Returns RGBColor.
+* Color color: Color value whose will be converted to `RGBColor`.
