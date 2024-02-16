@@ -1,4 +1,5 @@
 ### Frame
+`Frame` has two constructors.
 ```
 public Frame(int width, int height)
 {
@@ -17,6 +18,7 @@ public frame(int width, int height, RGBColor[] colorList)
 ```
 
 ### RGBColor
+`RGBColor` is simplified version of `Color`
 ```
  public RGBColor(byte red, byte green, byte blue)
  {
