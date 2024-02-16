@@ -2,7 +2,7 @@
 ```
 CreateFrameFromData(string numericText, int width, int height, Func<byte, RGBColor> colorizeFunction)
 ```
-Returns Frame which consists array list of RGBColor.
+Returns Frame which consists array list of `RGBColor`.
 
 * string numericText: Numerical string text. E.g "1071"
 
