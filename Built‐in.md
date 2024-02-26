@@ -27,3 +27,12 @@ public frame(int width, int height, RGBColor[] colorList)
      this.Blue = blue;
  }
 ```
+
+```
+ public RGBColor(Color color)
+ {
+     this.Red = color.R;
+     this.Green = color.G;
+     this.Blue = color.B;
+ }
+```
