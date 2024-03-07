@@ -1,5 +1,5 @@
 ### Frame
-`Frame` has two constructors.
+`Frame` is simple image data class. It has array of `RGBColor` named ColorList, `Width` and `Height`. It has two constructors.
 ```
 public Frame(int width, int height)
 {
