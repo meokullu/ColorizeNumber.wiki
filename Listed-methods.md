@@ -10,7 +10,7 @@ Returns Frame which consists array list of `RGBColor`.
 * Func<byte, RGBColor> colorizeFunction: A functions which will be used to choose colors for specified number.
 
 ```
-CreateFrameRandomly(RGBColor[] colorList, int width, int height)
+CreateFrameRandomly(int width, int height, RGBColor[] colorList)
 ```
 Returns a `Frame` which consists randomly colors from specified array of `RGBColor`.
 
@@ -21,7 +21,11 @@ Returns a `Frame` which consists randomly colors from specified array of `RGBCol
 ![2024-02-26-07-53-44-759](https://github.com/meokullu/ColorizeNumber/assets/4971757/fe66bb0b-6235-4d80-808e-66488f4999f6)
 
 ```
-CreateFrameRandomly(int width, int height)
+Frame CreateFrameRandomly(int width, int height, RandomColorLimit limits);
+```
+
+```
+CreateFrameRandomly(int width, int height);
 ```
 Returns a `Frame` which colors randomly distributed.
 
