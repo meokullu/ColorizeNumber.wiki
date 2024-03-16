@@ -53,15 +53,4 @@ Returns Frame which is created with given frame.
 
 * Bitmap bitmap: A bitmap.
 
-### Color - RGBColor conversion.
 
-```
-ToColor(RGBColor rGBColor)
-```
-Returns Color.
-* RGBColor rGBColor: RGBColor value whose will be converted to `System.Drawing.Color`.
-```
-ToRGBColor(Color color)
-```
-Returns RGBColor.
-* Color color: Color value whose will be converted to `RGBColor`.
