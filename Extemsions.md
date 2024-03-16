@@ -16,9 +16,9 @@ Returns RGBColor.
 ToByteArray(RGBColor[] rgbColorArray);
 ```
 Returns byte[].
-* RGBColor[] rgbColorArray:
+* `RGBColor[]` rgbColorArray:
 
 ```
 ToRGBColorArray(byte[] byteArray);
 ```
-* byte[] byteArray: 
+* `byte[]` byteArray: 
