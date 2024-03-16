@@ -1,7 +1,7 @@
 ### Frame
 `Frame` is simple image data class. It has array of `RGBColor` named ColorList, `Width` and `Height`. It has two constructors.
 ```
-public Frame(int width, int height)
+Frame(int width, int height)
 {
     ColorList = new RGBColor[width * height];
     Width = width;
@@ -9,7 +9,7 @@ public Frame(int width, int height)
 }
 ```
 ```
-public frame(int width, int height, RGBColor[] colorList)
+Frame(int width, int height, RGBColor[] colorList)
 {
     ColorList = colorList;
     Width = width;
@@ -20,7 +20,7 @@ public frame(int width, int height, RGBColor[] colorList)
 ### RGBColor
 `RGBColor` is simplified version of `Color`
 ```
- public RGBColor(byte red, byte green, byte blue)
+ RGBColor(byte red, byte green, byte blue)
  {
      this.Red = red;
      this.Green = green;
@@ -29,10 +29,31 @@ public frame(int width, int height, RGBColor[] colorList)
 ```
 
 ```
- public RGBColor(Color color)
+ RGBColor(Color color)
  {
      this.Red = color.R;
      this.Green = color.G;
      this.Blue = color.B;
  }
+```
+
+### RandomColorLimit
+`RandomColorLimit` is a class to provide minimum and maximum red, green and blue values in byte.
+```
+RandomColorLimit
+{
+public byte RedMin;
+public byte RedMax;
+public byte GreenMin;
+public byte GreenMax;
+public byte BlueMin;
+public byte BlueMax;
+}
+```
+#### Constructors
+```
+RandomColorLimit(byte redMax, byte greenMax, byte blueMax);
+```
+```
+RandomColorLimit(byte redMin, byte redMax, byte greenMin, byte greenMax, byte blueMin, byte blueMax);
 ```
