@@ -7,7 +7,7 @@ Returns Bitmap which is filled with given colorList from frame.
 
 ### GetBitmap
 ```
-GetBitmap(Frame frame)
+GetBitmap(Bitmap bitmap)
 ```
 Returns Frame which is created with given frame.
 * Bitmap bitmap: A bitmap.
