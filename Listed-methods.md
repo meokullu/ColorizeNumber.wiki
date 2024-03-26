@@ -35,22 +35,6 @@ Returns a `Frame` which colors randomly distributed.
 ![2024-02-26-07-54-08-927](https://github.com/meokullu/ColorizeNumber/assets/4971757/c4d12b40-bdb0-4efa-ba01-cc182242dece)
 
 
-### CreateBitmap
 
-```
-CreateBitmap(Frame frame)
-```
-Returns Bitmap which is filled with given colorList from frame.
-
-* Frame frame: A frame which consists array list of RGBColor, width and height.
-
-### GetBitmap
-
-```
-GetBitmap(Frame frame)
-```
-Returns Frame which is created with given frame.
-
-* Bitmap bitmap: A bitmap.
 
 
